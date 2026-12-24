@@ -25,7 +25,7 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
 
       - name: Publish SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856
         with:
           target_branch: output
           build_dir: dist
