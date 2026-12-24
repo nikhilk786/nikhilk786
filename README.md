@@ -120,6 +120,22 @@ Side projects, unfamiliar frameworks, unusual ideas, and small experiments that 
 
 <br/>
 
+## Contribution trail
+
+<p align="center">A visual trail generated from my GitHub contribution activity.</p>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikhilk786/nikhilk786/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikhilk786/nikhilk786/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/nikhilk786/nikhilk786/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<br/>
+
 ## Let's connect
 
 <p align="center">
