@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:080808,50:202020,100:383838&text=NIKHIL&fontColor=ffffff&fontSize=76&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Nikhil's profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050505,45:171717,100:303030&text=NIKHIL&fontColor=ffffff&fontSize=76&fontAlignY=42&desc=BUILDING%20ACROSS%20THE%20STACK&descAlignY=65&descSize=13&animation=fadeIn" width="100%" alt="Nikhil profile banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3200&pause=900&color=B8B8B8&center=true&vCenter=true&width=700&height=35&lines=Ideas+to+interfaces%2C+front+to+back.;Building+with+React+and+Next.js.;Creating+with+TypeScript+and+Tailwind+CSS.;Powered+by+Supabase+and+PostgreSQL." alt="Full-stack developer intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=16&duration=3000&pause=1000&color=B8B8B8&center=true&vCenter=true&width=700&height=35&lines=From+ideas+to+working+software.;Exploring+the+web+stack+and+beyond.;Build%2C+learn%2C+refine%2C+repeat.;Curiosity+keeps+the+ next+project+coming." alt="Introduction" />
 
 <br/><br/>
 
@@ -16,34 +16,50 @@
 
 <br/>
 
-<h2 align="center">FULL-STACK DEVELOPMENT, END TO END</h2>
+<h2 align="center">A FULL-STACK BUILDER WITH WIDE CURIOSITY</h2>
 
 <p align="center">
-I'm a Full Stack Developer interested in creating polished web experiences—from the interface users interact with to the data and services behind it.
+I'm Nikhil, a Full Stack Developer who enjoys shaping ideas into useful software and understanding how its pieces fit together.
 </p>
 
 <p align="center">
-My current toolkit brings together React, Next.js, TypeScript, Tailwind CSS, Supabase, and PostgreSQL.
+I work across interfaces, application logic, data, and the tools that help bring a product together.
 </p>
 
 <br/>
 
-## What I enjoy building
+## Areas I like exploring
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ◉ Thoughtful interfaces
+### ◉ Software and product craft
 
-Responsive web experiences built with React and Next.js, styled with Tailwind CSS, and made easier to maintain with TypeScript.
+Web and mobile applications, user interfaces, backend services, APIs, databases, architecture, and the details that make a product feel complete.
 
 </td>
 <td width="50%" valign="top">
 
-### ◉ Useful full-stack features
+### ◉ New and emerging tools
 
-Applications that connect a clear user experience to backend services and structured data with Supabase and PostgreSQL.
+Artificial intelligence, LLMs, automation, developer tooling, open source, Linux, and technologies that are still finding their shape.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◉ How systems fit together
+
+Communication between services, data flow, scalability, infrastructure, and the inner workings of the tools developers use.
+
+</td>
+<td width="50%" valign="top">
+
+### ◉ Learning by experimenting
+
+Side projects, unfamiliar frameworks, unusual ideas, and small experiments that turn curiosity into practical experience.
 
 </td>
 </tr>
@@ -51,15 +67,37 @@ Applications that connect a clear user experience to backend services and struct
 
 <br/>
 
-## My toolkit
+## Technologies and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,supabase,postgres&theme=dark" alt="React, Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,django,reactnative,expo,tailwind&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Django, React Native, Expo, Tailwind CSS" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,aws,docker,vercel,git,github,linux,bash,vscode,figma&theme=dark" alt="PostgreSQL, MySQL, Supabase, AWS, Docker, Vercel, Git, GitHub, Linux, Bash, VS Code, Figma" />
+</p>
+
+<p align="center">
+  <sub>Tools for the work at hand, with plenty left to explore.</sub>
 </p>
 
 <br/>
 
-## GitHub at a glance
+## Topics on my radar
+
+<div align="center">
+
+| 01 — Applied AI | 02 — System design |
+|:---:|:---:|
+| Building practical experiences with AI, language models, and automation. | Learning how components, services, and data combine into reliable systems. |
+
+| 03 — Developer tools | 04 — New ideas |
+|:---:|:---:|
+| Improving workflows through useful tools, better automation, and thoughtful DX. | Trying new languages, frameworks, open-source projects, and technologies. |
+
+</div>
+
+<br/>
+
+## GitHub activity
 
 <div align="center">
 
@@ -76,26 +114,30 @@ Applications that connect a clear user experience to backend services and struct
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nikhilk786&bg_color=0d1117&color=aaaaaa&line=888888&point=ffffff&area=true&area_color=333333&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nikhilk786&bg_color=0d1117&color=aaaaaa&line=888888&point=ffffff&area=true&area_color=333333&hide_border=true" width="100%" alt="GitHub contribution activity" />
 
 </div>
 
 <br/>
 
-## Say hello
+## Let's connect
 
 <p align="center">
-Thanks for stopping by. Connect with me here on GitHub and have a look at what I'm building.
+If you're into building software, exploring technology, or sharing ideas, feel free to connect with me on GitHub.
 </p>
 
 <div align="center">
 
 <a href="https://github.com/nikhilk786">
-  <img src="https://img.shields.io/badge/VIEW_MY_GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="Visit my GitHub profile" />
+  <img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="Connect on GitHub" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:383838,100:080808&height=110&section=footer" width="100%" alt="Decorative footer" />
+<sub>Stay curious. Keep building.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,100:050505&height=110&section=footer" width="100%" alt="Decorative footer" />
 
 </div>
