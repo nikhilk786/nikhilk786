@@ -70,9 +70,9 @@ Side projects, unfamiliar frameworks, unusual ideas, and small experiments that 
 ## Technologies and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,django,reactnative,expo,tailwind&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Django, React Native, Expo, Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,django,postgres,mysql,tailwind&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Django, PostgreSQL, MySQL, Tailwind CSS" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,aws,docker,vercel,git,github,linux,bash,vscode,figma&theme=dark" alt="PostgreSQL, MySQL, Supabase, AWS, Docker, Vercel, Git, GitHub, Linux, Bash, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=supabase,aws,docker,vercel,git,github,linux,bash,vscode,figma&theme=dark" alt="Supabase, AWS, Docker, Vercel, Git, GitHub, Linux, Bash, VS Code, Figma" />
 </p>
 
 <p align="center">
