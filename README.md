@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=16&duration=3000&pause=1000&color=B8B8B8&center=true&vCenter=true&width=700&height=35&lines=From+ideas+to+working+software.;Exploring+the+web+stack+and+beyond.;Build%2C+learn%2C+refine%2C+repeat.;Curiosity+keeps+the+ next+project+coming." alt="Introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=16&duration=3000&pause=1000&color=B8B8B8&center=true&vCenter=true&width=700&height=35&lines=From+ideas+to+working+software.;Exploring+the+web+stack+and+beyond.;Build%2C+learn%2C+refine%2C+repeat.;Curiosity+keeps+the+next+project+coming." alt="Introduction" />
 
 <br/><br/>
 
